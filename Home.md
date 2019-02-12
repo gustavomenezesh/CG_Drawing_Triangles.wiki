@@ -63,7 +63,31 @@ Temos que |dx| > |dy|, dy > 0 e dx < 0, pelo fato de dx ser maior que o dy, vamo
 
 Portanto, para os demais octantes segue o mesmo padrão utilizado, quando o dx ser negativo invertemos o sinal do dx e ao invés de incrementar o x, nos decrementamos. Quando o dx > dy usamos como base o octante 0, caso contrário usamos como base o octante 1.
 
+Como resultado:
+
+![](https://i.imgur.com/zDIsGjI.png)
 
 ### DrawTriangle()
 
+Esse método tem como entrada 3 pontos, e sua função é interligá-los através do DrawLine() para formar um triângulo.
 
+![](https://i.imgur.com/K6vUFuR.png)
+Chamando o DrawTriangle():
+	
+       
+    Color c0;
+
+    c0.r = 255;
+
+	c0.g = 255;
+
+	c0.b = 255;
+
+	c0.a = 120;
+
+    DrawTriangle(0,256,c0,256,0,c0,512,256,c0);
+
+
+Temos como resultado:
+
+![](https://i.imgur.com/jXESxVq.png)
