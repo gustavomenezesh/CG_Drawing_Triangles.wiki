@@ -37,3 +37,4 @@ Com isso basta somar um no indice do ponteiro, para cada compontente do RGBA e m
 
 
 
+![](https://i.imgur.com/v6xlpjV.png)
