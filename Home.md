@@ -2,7 +2,7 @@
 ## Desenvolvido por Gustavo Menezes e Danilo Henrique
 
 ### Introdução
-Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de quatro metódos: PutPixel(), DrawLine(), DrawTriangle(), InterpolaCor().
+Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de três metódos: PutPixel(), DrawLine(), DrawTriangle().
 
 # PutPixel()
 Neste primeiro metódo iremos manipular um framebuffer simulado pelo Professor através de um ponteiro(FBptr), onde ele o alocou preenchendo todas suas posições com 0: 
@@ -26,4 +26,29 @@ Com isso basta somar um ao índice do ponteiro, para cada compontente do RGBA e 
 # DrawLine()
 Esse metódo tem como objetivo rasterizar uma reta a partir de dois pixels.
 
-Utilizamos como base o Algoritmo de Bresenham, porém o algoritmo funcionava apenas para o primeiro octante(inclinação entre 0-45°) e tivemos que generaliza-lo para os oito octantes para que fosse possível desenhar todas as retas necessárias para o triângulo.
+Utilizamos como base o Algoritmo de Bresenham, porém o algoritmo funcionava apenas para o **Octante 0**(inclinação entre 0-45°) e tivemos que generaliza-lo para os oito octantes para que fosse possível desenhar todas as retas necessárias para o triângulo.
+
+Os octantes seguem as seguintes condições:
+
+
+![](https://i.imgur.com/AkpGvnB.jpg)
+
+### Para o octante 0
+
+Temos que |dx| > |dy| , dy > 0 e dx > 0 se encaixando nas condições do algoritmo de bresenham, com isso basta implementar o código.
+
+![](https://i.imgur.com/PydaiBJ.png) 
+
+### Para o octante 1
+
+Temos que |dy| > |dx|, dy > 0 e dx > 0, tendo que modificar o algoritmo de bresenham para rasterizar esta reta, então percebemos que bastava trocar o eixo X pelo eixo Y, que seguiria o mesmo padrão do Octante 0.
+
+![](https://i.imgur.com/XnmpsIo.png)
+
+Como trocamos os eixos, tivemos que troca dx com dy , a condição do while irá ser em relação ao Y e também invertemos os incrementos (Onde se incrementava o X, agora incrementa o Y, e vice versa).
+
+### Para o octante 2
+
+Temos que |dy| > |dx|, dy > 0 e dx < 0,quando rotaciamos o octante 2 em relação ao eixo Y percebemos que são equivalentes, ou seja, iremos usar como base o código do octante 1 com algumas modificações.
+
+![](https://i.imgur.com/CZh0Sqx.png)
