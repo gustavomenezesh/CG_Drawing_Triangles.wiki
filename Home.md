@@ -49,6 +49,21 @@ Como trocamos os eixos, tivemos que troca dx com dy , a condição do while irá
 
 ### Para o octante 2
 
-Temos que |dy| > |dx|, dy > 0 e dx < 0,quando rotaciamos o octante 2 em relação ao eixo Y percebemos que são equivalentes, ou seja, iremos usar como base o código do octante 1 com algumas modificações.
+Temos que |dy| > |dx|, dy > 0 e dx < 0, como o dy é maior que o dx, iremos usar como base o código do octante 1 com algumas modificações.
 
 ![](https://i.imgur.com/CZh0Sqx.png)
+
+Para realizar a comparação de dx com dy, e deixá-lo positivo para a realização dos cálculos, tivemos que inverter o sinal do dx. E onde incrementaríamos o X, agora vamos o decrementar. Pelo fato do dx ser negativo.
+
+### Para o octante 3 
+
+Temos que |dx| > |dy|, dy > 0 e dx < 0, pelo fato de dx ser maior que o dy, vamos usar o código do octante 0, com as modificações feitas no octante 2(onde o dx < 0)
+
+![](https://i.imgur.com/dxk2yyS.png)
+
+Portanto, para os demais octantes segue o mesmo padrão utilizado, quando o dx ser negativo invertemos o sinal do dx e ao invés de incrementar o x, nos decrementamos. Quando o dx > dy usamos como base o octante 0, caso contrário usamos como base o octante 1.
+
+
+### DrawTriangle()
+
+
