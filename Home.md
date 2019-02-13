@@ -2,7 +2,7 @@
 ## Desenvolvido por Gustavo Menezes e Danilo Henrique
 
 ### Introdução
-Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de três metódos: PutPixel(), DrawLine(), DrawTriangle().
+Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de quatro metódos: PutPixel(), DrawLine(), DrawTriangle() e InterpolaCor().
 
 # PutPixel()
 Neste primeiro metódo iremos manipular um framebuffer simulado pelo Professor através de um ponteiro(FBptr), onde ele o alocou preenchendo todas suas posições com 0: 
@@ -91,3 +91,24 @@ Chamando o DrawTriangle():
 Temos como resultado:
 
 ![](https://i.imgur.com/jXESxVq.png)
+
+#InterpolaCor()
+
+Essa função consiste em interpolar as cores de um ponto à outro de maneira suave.
+Ela recebe duas cores(final e inicial) e uma valor real, que dar a suavidade na interpolação:
+
+![](https://i.imgur.com/hryNJuL.png)
+
+A cor (c) a ser printada, começa com os mesmos valores da cor inicial(c0), e vai sendo decrementada pela diferença da cor final pela inicial multiplicado pelo delta, que vai ser atualizado a cada loop durante o DrawLine(), da seguinte forma:
+
+
+    
+    i++;  
+    delta = ((float)i)/((float)dx);
+
+Onde o denominador sempre irá ser a maior variação(dx ou dy) do octante que está sendo rasterizado a reta;
+Dessa forma o delta irá aumentar a cada loop, que vai , cada vez mais, aproximar a cor (c) da cor final(c1).
+
+Na imagem abaixo, o mesmo triangulo da função drawTriangle() usando a interpolação de cores entre os pontos:
+
+![](https://i.imgur.com/6bmJaL1.png)
