@@ -124,5 +124,7 @@ Gostamos do trabalho pelo fato de aprender sobre um assunto fazendo algo funcion
 # Referências
 
 .Slides das aulas
+
 .https://johannesca.github.io/cg_t1/
+
 .https://github.com/ThiagoLuizNunes/CG-Assignments/tree/master/cg_framework
