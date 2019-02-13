@@ -1,5 +1,5 @@
-# Projeto de Computação Gráfica 
-## Desenvolvido por Gustavo Menezes e Danilo Henrique
+# Projeto de Introdução à Computação Gráfica 
+## Desenvolvido por Gustavo Menezes(Matrícula: 20180136414) e Danilo Henrique(Matrícula: 20170140478)
 
 ### Introdução
 Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de quatro metódos: PutPixel(), DrawLine(), DrawTriangle() e InterpolaCor().
@@ -92,7 +92,7 @@ Temos como resultado:
 
 ![](https://i.imgur.com/jXESxVq.png)
 
-#InterpolaCor()
+# InterpolaCor()
 
 Essa função consiste em interpolar as cores de um ponto à outro de maneira suave.
 Ela recebe duas cores(final e inicial) e uma valor real, que dar a suavidade na interpolação:
@@ -112,3 +112,17 @@ Dessa forma o delta irá aumentar a cada loop, que vai , cada vez mais, aproxima
 Na imagem abaixo, o mesmo triangulo da função drawTriangle() usando a interpolação de cores entre os pontos:
 
 ![](https://i.imgur.com/6bmJaL1.png)
+
+# Conclusão
+
+O desenvolvimento do trabalho foi tranquilo, o maior problema era achar a lógica para os outros octantes, mas quando o padrão entre eles é identificado, fica mais simples de implementar os octantes restantes.
+
+Achamos interessante a questão da interpolação que tivemos que analisar a lógica dos algoritmos já implementados, e percebemos que tem várias formas de realizar a interpolação entre cores.
+
+Gostamos do trabalho pelo fato de aprender sobre um assunto fazendo algo funcional, fica mais interessante e mais didático, facilitando o aprendizado.
+
+# Referências
+
+.Slides das aulas
+.https://johannesca.github.io/cg_t1/
+.https://github.com/ThiagoLuizNunes/CG-Assignments/tree/master/cg_framework
