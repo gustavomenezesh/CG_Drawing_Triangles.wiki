@@ -333,4 +333,10 @@ Agora generalizamos o algoritmo para carregar qualquer malha. Criamos uma struct
 
 **Conclusão**
 
-Consideremos positivo o trabalho pois o algoritmo implementado correspondeu a proposta do trabalho. O projeto também possibilitou um melhor entedimento do processo de transformações do vértice do espaço do objeto até chegar na tela. As dificuldades encontradas foram as multiplicações das matrizes, pois utilizamos a pós-multiplicação e com a utilização da GLM as coordenadas chegavam negativa na tela. 
+Consideremos positivo o trabalho pois o algoritmo implementado correspondeu a proposta do trabalho. O projeto também possibilitou um melhor entendimento do processo de transformações do vértice do espaço do objeto até chegar na tela. As dificuldades encontradas foram as multiplicações das matrizes, pois utilizamos a pós-multiplicação e com a utilização da GLM as coordenadas chegavam negativa na tela. 
+
+# Referências
+
+.Disponível em:
+
+.Slides utilizados em sala de aula.
