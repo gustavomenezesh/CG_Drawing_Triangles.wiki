@@ -317,6 +317,20 @@ definindo os pontos a serem ligados e rasterizando as arestas.
   
         Figura 19 - Resultado obtido.
 
+Agora generalizamos o algoritmo para carregar qualquer malha. Criamos uma struct onde guardará os vértices e os índices da malha. Com a struct definida, podemos aplicar as transformações em cada vértice do objeto.
+
+![](https://i.imgur.com/IkAk7ST.png)
+
+    Figura 20 - Implementação da Struct.
+
+![](https://i.imgur.com/eCdUodm.png)
+
+    Figura 21 - Aplicando as transformações no objeto em cada processo do Pipeline explicado anteriormente.
+
+![](https://i.imgur.com/HvP82pV.png)
+
+    Figura 22 - Resultado obtido.
+
 **Conclusão**
 
-Consideremos positivo o trabalho pois o algoritmo implementado correspondeu a proposta do trabalho. Tivemos dificuldades em definir...
+Consideremos positivo o trabalho pois o algoritmo implementado correspondeu a proposta do trabalho. O projeto também possibilitou um melhor entedimento do processo de transformações do vértice do espaço do objeto até chegar na tela. As dificuldades encontradas foram as multiplicações das matrizes, pois utilizamos a pós-multiplicação e com a utilização da GLM as coordenadas chegavam negativa na tela. 
