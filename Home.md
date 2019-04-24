@@ -1,6 +1,8 @@
 # Projeto de Introdução à Computação Gráfica 
 ## Desenvolvido por Gustavo Menezes(Matrícula: 20180136414) e Danilo Henrique(Matrícula: 20170140478)
 
+### Rasterização de Linhas
+
 ### Introdução
 Este projeto tem  como objetivo desenhar triângulos a partir da rasterização de linhas e para isso foi necessário a implementação de quatro metódos: PutPixel(), DrawLine(), DrawTriangle() e InterpolaCor().
 
